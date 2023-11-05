@@ -6,7 +6,7 @@ Welcome to the PSPi 6 GitHub repository! This project is a combination of hardwa
 
 ## Getting Started
 
-Get up and running using the PSPi 6 [Getting Started](https://github.com/othermod/PSPi-Version-6/tree/main/docs/Getting_Started.md) page.
+Get up and running using the PSPi 6 [Getting Started](https://github.com/othermod/PSPi-Version-6/wiki/Getting-Started) page.
 
 ## Compatibility
 
@@ -94,10 +94,10 @@ Works with many operating systems, including RetroPie, Lakka, Ubuntu, Raspberry 
 - **Code Efficiency:** All functionalities are programmed in C for optimal performance.
 
 ## Troubleshooting
-Solve issues with the [Troubleshooting guide](https://github.com/othermod/PSPi-Version-6/tree/main/docs/Troubleshooting.md).
+Solve issues with the [Troubleshooting guide](https://github.com/othermod/PSPi-Version-6/wiki/Getting-Started).
 
 ## Items Needed
-To get started with PSPi 6, you'll need various items categorized into Genuine PSP 1000 Series Parts, PSPi 6 Components, and Optional Parts. For a detailed list, refer to the [Getting Started](https://github.com/othermod/PSPi-Version-6/tree/main/docs/Getting_Started.md) page.
+To get started with PSPi 6, you'll need various items categorized into Genuine PSP 1000 Series Parts, PSPi 6 Components, and Optional Parts. For a detailed list, refer to the [Getting Started](https://github.com/othermod/PSPi-Version-6/wiki/Getting-Started) page.
 
 ## Resources
 - [**Code for Raspberry Pi**](https://github.com/othermod/PSPi-Version-6/tree/main/drivers): Essential code for integrating the Raspberry Pi and Atmega.
