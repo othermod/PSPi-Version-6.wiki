@@ -10,7 +10,7 @@
   - **Volume and Mute Controls:** Immediate feedback displayed when adjusting volume or muting audio.
   - **WiFi Status:** Displays information regarding WiFi connection.
 
-## Power Management Features
+# Power Management Features
 - **Power On/Off:** Graceful startup and shutdown with a momentary push switch. More details in the Input section.
 - **Charging and Battery Management**: Efficient charging with real-time battery status.
     - Supports 3.7v batteries with a JST PH 2.0mm connector.
@@ -21,12 +21,12 @@
     - Auto forced power-off when the battery voltage drops below 3.08v.
 - **Power Supply and USB**: Supports external USB power input and provides output power to external USB devices. The miniUSB port does not provides power to external devices unless the PSPi is powered on, with one exception. If the barrel jack is plugged in, the power from the barrel jack will pass through directly to the miniUSB port. This is useful when a USB device needs extra power.
 
-## Audio Features
+# Audio Features
 - **Audio Quality:** PWM audio signal processed through a low-noise buffer and filters for enhanced quality.
 - **Headphone Integration:** Automatic speaker muting upon headphone connection.
 - **Volume and Mute Controls:** Adjustable via buttons, with immediate feedback displayed on the OSD.
 
-## Input/Output and Control Features
+# Input/Output and Control Features
 - **Switches and Buttons:** Various controls for power modes, display brightness, and volume.
   - **Power Switch:** Has multiple functions.
     - **Power On:** Sliding upward momentarily powers the PSPi on.
@@ -54,7 +54,7 @@
   - **I2C:** The board includes pads for SDA and SCL, enabling the use of additional I2C devices.
   - **Touch:** Includes the connections necessary to use a touch panel. More details will come at a later time if I can get this working.
 
-## Efficiency Features
+# Efficiency Features
 - **Power Save Mode:** Reduces power consumption and indicates status via the battery outline color.
   - The left switch puts the Raspberry Pi into a lower power mode using the governor.
   - This will also disable WiFi, depending on whether it's configured to do that.
