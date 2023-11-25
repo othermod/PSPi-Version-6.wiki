@@ -1,1 +1,2 @@
-placeholder
+# CM4 Not Shutting Off
+If the PSPi does not power off after shutdown when using a CM4, that's because the CM4 recently got a firmware update that changes how it functions at shutdown. To change this setting, do the following:
