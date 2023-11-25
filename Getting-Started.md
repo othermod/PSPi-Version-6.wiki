@@ -1,5 +1,3 @@
-# PSPi 6 Project - Getting Started Guide
-
 This guide will help you determine what needs to be purchased, and get you started with assembling and setting up the PSPi 6.
 
 ## Operating System Images
