@@ -14,16 +14,13 @@ The following table outlines the images I have available for the various operati
 | Batocera         |               |                  |                  |              |              |
 | Kali             |          ☑️     |                  |                  |       ☑️       |              |
 
-_Note: OS compatibility may vary across different Raspberry Pi models._
-
 ***
 
 **Custom Operating System Setup Instructions**
 
-If you're looking to set up your own operating system for the PSPi Version 6 project, you'll need to modify the config.txt file to ensure compatibility with your Raspberry Pi model and chosen OS. Here's how you can do it:
+If you're looking to set up your own operating system for the PSPi Version 6 project, you'll need to modify the config.txt file  your Raspberry Pi model and OS. Here's how you can do it:
 
-Step 1: Choose the Right Config File
-Based on your Raspberry Pi model, download the appropriate config.txt file from our [GitHub repository](https://github.com/othermod/PSPi-Version-6/tree/main/configs):
+Step 1: Based on your Raspberry Pi model, download the appropriate config.txt and (board).txt file from my [GitHub repository](https://github.com/othermod/PSPi-Version-6/tree/main/rpi/configs):
 
 Raspberry Pi Zero: Use the pi0.txt file.
 Raspberry Pi CM4: Use the cm4.txt file.
@@ -39,15 +36,14 @@ Some operating systems may require additional adjustments or specific settings. 
 
 **Driver Installation Instructions**
 
-To fully utilize the capabilities of your PSPi Version 6, you'll need to install several drivers that enable various functionalities. Below are the steps to install these drivers, which can be found in our [GitHub repository](https://github.com/othermod/PSPi-Version-6/tree/main/drivers).
+To fully utilize the capabilities of your PSPi 6, you'll need to install drivers that enable various functionalities.
 
-Step 1: Download the Drivers
-Navigate to the [drivers section](https://github.com/othermod/PSPi-Version-6/tree/main/drivers) of our GitHub repository and download the following drivers:
+Step 1: Navigate to the [drivers section](https://github.com/othermod/PSPi-Version-6/tree/main/rpi/drivers) of the GitHub repository and download the following drivers:
 
-Main Program: Manages all i2c communication for board functions.
-OSD (On-Screen Display): Displays the mute status, brightness level, volume level, and mute condition. (Note: Currently, the OSD is only compatible with 32-bit Linux systems.)
-Gamepad: Creates a Linux gamepad for gaming operating systems.
-Mouse: Provides mouse functionality for standard operating systems.
+- Main Program: Manages all i2c communication for board functions.
+- OSD (On-Screen Display): Displays the mute status, brightness level, volume level, and mute condition. (Note: Currently, the OSD is only compatible with 32-bit Linux systems.)
+- Gamepad: Creates a Linux gamepad for gaming operating systems.
+- Mouse: Provides mouse functionality for standard operating systems.
 Both 32-bit and 64-bit Linux versions are available for all drivers, except the OSD, which is only available for 32-bit systems at this time.
 
 Step 2: Installation
