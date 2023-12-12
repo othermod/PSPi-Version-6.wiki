@@ -43,6 +43,7 @@ This guide will help you determine what needs to be purchased, and get you start
 - Runs 16-bit era games smoothly; some PlayStation 1 titles are playable.
 - Better multitasking and improved performance in OS.
 - Still very efficient, and will give a long use time between 3 and 12 hours.
+- This is my personal favorite, because it balances performance and play time.
 
 #### Raspberry Pi Compute Module 4 (CM4)
 
