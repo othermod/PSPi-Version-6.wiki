@@ -27,11 +27,8 @@ This guide will help you determine what needs to be purchased, and get you start
 
 - **eMMC Storage**: Slightly faster at bootup, but the storage size is fixed. You cannot use an SD card in the eMMC version.
 - **Lite Version**: Flexible, uses SD cards for storage. Best if you expect to store large amounts of data.
-
-##### SD Card
-
-- **Maximum Size**: Up to 1TB.
-- **Recommended Speed**: UHS-I U3 or higher.
+  - **Maximum Size**: Up to 1TB, but I have only tested up to 128GB.
+  - **Recommended Speed**: UHS-I U3 or higher.
 
 ## OS Performance and Battery Life Considerations
 
