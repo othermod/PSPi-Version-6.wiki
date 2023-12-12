@@ -18,4 +18,4 @@
 
 ## Optional Parts:
 - **CM4 Carrier**: An adapter board that allows you to use a Raspberry Pi CM4 in the PSPi.
-- **Headphone Board**: Allows you to use headphones with your PSPi 6. This is currently included with the purchase of a PSPi 6 Board.
+- **Headphone Board**: Allows you to use headphones with your PSPi 6.
