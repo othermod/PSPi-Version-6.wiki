@@ -8,7 +8,6 @@
   - **Brightness:** Provides real-time feedback when adjusting brightness levels.
   - **Battery Status and Charge Levels:** Displays real-time battery status and charge levels.
   - **Volume and Mute Controls:** Immediate feedback displayed when adjusting volume or muting audio.
-  - **WiFi Status:** Displays information regarding WiFi connection.
 
 # Power Management Features
 - **Power On/Off:** Graceful startup and shutdown with a momentary push switch. More details in the Input section.
@@ -45,7 +44,7 @@
       - Press or hold Vol - or + to adjust the volume.
 - **LED Indicators:** Indicate SD/eMMC activity, WiFi status, and power status.
   - SD and eMMC activity indicator is above the left switch.
-  - WiFi connection status indicator is below the left switch (programmable).
+  - WiFi connection status indicator is below the left switch (programmable). The LED turns on when WiFi is connected.
   - Power status is indicated by the right LED. Normal status is a green LED, which turns orange for charging or low battery.
 - **RTC (Real-Time Clock):** Maintains time and date when powered off.
 - **Microcontroller:** Atmega8a manages essential functions to reduce Raspberry Pi load.
