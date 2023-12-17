@@ -1,6 +1,6 @@
 # Video and Display Features
 - **LCD Compatibility:** This is designed for a high resolution [800x480 LCD](https://www.ebay.com/itm/4-3-inch-800x480-IPS-TFT-LCD-Module-All-Viewing-Optional-TouchScreen-Display-/292806918081?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338322564&customid=&toolid=10001&mkevt=1), but works with many 40-pin LCDs.
-- **Color Depth**: Supports 21-bit and 24-bit DPI for different Raspberry Pi models.
+- **Color Depth**: Supports different color depth depending on the Raspberry Pi Model.
     - 21-bit DPI 777 when using 40-pin Raspberry Pi boards.
     - 24-bit DPI 888 when using the Raspberry Pi CM4.
 - **Brightness Control:** 8 levels of adjustment available via display button.
