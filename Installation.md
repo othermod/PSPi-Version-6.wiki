@@ -8,7 +8,7 @@ My earlier video also shows a quick installation of an earlier prototype.
 
 [![My Video](https://img.youtube.com/vi/wA1yUhmJxmM/0.jpg)](https://www.youtube.com/watch?v=wA1yUhmJxmM)
 
-MoBS also made a video showing the installation process.
+MoBS also made a video showing the installation process, and he has a few other PSPi videos on his channel. Some of them show a process that differs slightly from what is needed currently because the PCB design changed slightly after the prototypes were made.
 
 [![My Video](https://img.youtube.com/vi/wrqCZ1XJQz4/0.jpg)](https://www.youtube.com/watch?v=wrqCZ1XJQz4&ab_channel=MakeorBreakSociety)
 
