@@ -8,4 +8,9 @@ My earlier video also shows a quick installation of an earlier prototype.
 
 [![My Video](https://img.youtube.com/vi/wA1yUhmJxmM/0.jpg)](https://www.youtube.com/watch?v=wA1yUhmJxmM)
 
+MoBS also made a video showing the installation process.
+
+[![My Video](https://img.youtube.com/vi/wrqCZ1XJQz4/0.jpg)](https://www.youtube.com/watch?v=wrqCZ1XJQz4&ab_channel=MakeorBreakSociety)
+
+
 These videos do not show the soldering of the joystick contact pads and the barrel jack connector. I'll film a video soon to show that process.
