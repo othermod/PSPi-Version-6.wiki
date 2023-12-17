@@ -7,11 +7,10 @@ This guide will help you determine what needs to be purchased, and get you start
 - PSP 1000 Shell: The PSPi is designed only for the original PSP 1000 series. This should be compatible with any model in the original 1000 series, such as PSP-1000, 1001, or 1002.
 
 #### Supported Raspberry Pi Models
-  - **40-pin Versions**: Compatible with all models featuring a 40-pin GPIO header.
+  - **40-pin Versions**: Compatible with all models featuring a 40-pin GPIO header. The PSP shell houses the Raspberry Pi Zero, Zero 2W, and CM4 with no case modification needed. It will NOT house the larger Raspberry Pi 3, 4, and 5 boards.
   - **Compute Module 4**: Can be used with the optional CM4 Carrier board.
-  - **Size Compatibility**: The PSP shell houses the Raspberry Pi Zero, Zero 2W, and CM4 with no case modification needed. It will not house the larger Raspberry Pi 3, 4, and 5 boards.
   - **Installation Ease**:
-    - 40-pin models: Direct plug-and-play with a pre-soldered header. USB requires soldering two wires.
+    - 40-pin models: Direct plug-and-play with a pre-soldered header. USB data connection requires soldering two wires.
     - CM4 boards: Solder-free setup using the CM4 Carrier.
 
 ## RAM and Storage Recommendations
@@ -40,7 +39,7 @@ This guide will help you determine what needs to be purchased, and get you start
 
 #### Raspberry Pi Zero 2W
 
-- Runs 16-bit era games smoothly; some PlayStation 1 titles are playable.
+- Runs 16-bit era games smoothly; many PlayStation 1 games play well.
 - Better multitasking and improved performance in OS.
 - Still very efficient, and will give a long use time between 3 and 12 hours.
 - This is my personal favorite, because it balances performance and play time.
