@@ -10,7 +10,7 @@ The following table outlines the images I have available for the various operati
 |------------------|:-------------:|:----------------:|:----------------:|:------------:|:------------:|
 | RetroPie         |      ☑️       |                  |                  |        ☑️    |              |
 | Lakka            |               |        ☑️          |                  |      ☑️        |       ☑️       |
-| Ubuntu           |               |                  |                  |              |              |
+| Ubuntu           |               |                  |                  |        ☑️      |              |
 | Raspberry Pi OS  |         ☑️      |       ☑️           |                  |     ☑️         |              |
 | Batocera         |               |                  |                  |              |              |
 | Kali             |          ☑️     |                  |                  |       ☑️       |              |
