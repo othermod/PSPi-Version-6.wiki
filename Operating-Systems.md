@@ -11,7 +11,7 @@ The following table outlines the images I have available for the various operati
 | Lakka            |               |        ☑️          |                  |      ☑️        |       ☑️       |
 | Ubuntu           |               |                  |                  |              |       ☑️       |
 | Raspberry Pi OS  |         ☑️      |       ☑️           |                  |     ☑️         |              |
-| Batocera         |               |                  |                  |              |              |
+| Batocera         |               |                  |                  |              |       ☑️       |
 | Kali             |          ☑️     |                  |                  |       ☑️       |              |
 
 ***
