@@ -13,6 +13,7 @@ The following table outlines the images I have available for the various operati
 | Raspberry Pi OS  |         ☑️      |       ☑️           |                  |     ☑️         |              |
 | Batocera         |               |                  |                  |              |       ☑️       |
 | Kali             |          ☑️     |                  |                  |       ☑️       |              |
+| Recalbox             |               |                  |                  |              |       ☑️       |
 
 ***
 
