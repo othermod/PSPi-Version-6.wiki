@@ -43,5 +43,4 @@ Full instructions are available in the [GitHub repository](https://github.com/ot
 6. Power off the PSPi, then reset the CM4 Carrier switch to SD/eMMC boot.
 
 ### Note
-- **Direct SD Card Method**: Insert MicroSD card into the computer and use Raspberry Pi Imager.
-- **USB Connection Method (rpiboot)**: Suitable for eMMC and CM4 Lite boards, less efficient for CM4 Lite due to USB 2.0 speed.
+- Inserting the MicroSD card into your computer is the best way to flash the OS when using CM4 Lite boards. The rpiboot method does work on both eMMC and Lite boards, but it is very slow due to the USB 2.0 speed.
