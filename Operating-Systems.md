@@ -35,7 +35,7 @@ Full instructions are available in the [GitHub repository](https://github.com/ot
 6. Safely eject the SD card after completion.
 
 ### For eMMC and Lite Boards
-1. Install and run rpiboot from the [Raspberry Pi GitHub repository](https://github.com/raspberrypi/usbboot). This will make the eMMC appear as a mass storage device. Rpiboot will start in a command window and wait for the CM4 to be detected.
+1. Install and run rpiboot from the [Raspberry Pi GitHub repository](https://github.com/raspberrypi/usbboot/raw/master/win32/rpiboot_setup.exe). This will make the eMMC appear as a mass storage device. Rpiboot will start in a command window and wait for the CM4 to be detected.
 2. Power the PSPi off, then set the CM4 Carrier switch to USB boot.
 3. Connect the CM4 board to your computer using a miniUSB cable, and power on the PSPi back on. Rpiboot will see the CM4.
 4. Open Raspberry Pi Imager, which will recognize the CM4's eMMC as an SD card.
