@@ -1,6 +1,6 @@
 This page showcases mods created by the community. They are not official to this project, nor with there be any direct support for any of these mods. Please reach out to the respected user on Discord, of via GitHub for assistance.
 
-## Replacement UMD Doors:
+## PSP Custom Shell Components:
 
 | File                                      | STL             | 3MF             | Author         |
 | :---------------------------------------- |:----------------|:----------------|:---------------|
