@@ -8,7 +8,7 @@ The following table outlines the images I have available for the various operati
 | Operating System | Zero (32-bit) | Zero 2W (32-bit) | Zero 2W (64-bit) | CM4 (32-bit) | CM4 (64-bit) |
 |------------------|:-------------:|:----------------:|:----------------:|:------------:|:------------:|
 | RetroPie         |      ☑️       |        ☑️          |        ☑️          |        ☑️    |        ☑️      |
-| Lakka            |               |        ☑️          |                  |      ☑️        |       ☑️       |
+| Lakka            |        ☑️       |        ☑️          |                  |      ☑️        |       ☑️       |
 | Ubuntu           |               |                  |                  |              |       ☑️       |
 | Raspberry Pi OS  |         ☑️      |       ☑️           |                  |     ☑️         |              |
 | Batocera         |               |                  |                  |              |       ☑️       |
