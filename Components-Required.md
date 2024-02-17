@@ -15,6 +15,7 @@
 - **PSPi 6 Board:** The main board of the project, compatible with all 40-pin Raspberry Pi models. Raspberry Pi boards can plug directly into it.
 - **Battery:** If you plan to use your PSPi 6 on the go, you'll need a battery with a JST PH 2.0mm connector.
 - **LCD:** The original PSP-1000 LCD will not work with the PSPi 6.
+- **Raspberry Pi:** Check out the [Compatibility](https://github.com/othermod/PSPi-Version-6/wiki/Compatibility) for help choosing a version.
 
 ## Optional Parts
 - **CM4 Carrier**: An adapter board that allows you to use a Raspberry Pi CM4 in the PSPi.
