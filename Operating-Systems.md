@@ -21,9 +21,9 @@ The following table outlines the images made by othermod for the various operati
 
 The following table outlines the images made by members of the community:
 
-| Operating System | Zero (32-bit) | Zero 2W (32-bit) | Zero 2W (64-bit) | CM4 (32-bit) | CM4 (64-bit) |
-|------------------|:-------------:|:----------------:|:----------------:|:------------:|:------------:|
-| placeholder         |             |                  |                  |            |              |
+| Operating System | Created By| Zero (32-bit) | Zero 2W (32-bit) | Zero 2W (64-bit) | CM4 (32-bit) | CM4 (64-bit) |
+|------------------|:-------------:|:----------------:|:----------------:|:------------:|:------------:|:------------:|
+| placeholder         |             |                  |                  |            |              |              |
 
 ***
 
