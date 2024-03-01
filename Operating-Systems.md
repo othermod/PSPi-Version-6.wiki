@@ -1,9 +1,10 @@
 ## OS Images
-To get started quickly, you can download the pre-configured OS images provided:
+To get started quickly, you can download a pre-configured OS image.
 
-- Download here: [OS Images for PSPi 6](https://drive.proton.me/urls/04X9SX1KG8#zOBARZruUlqs)
+### othermod's OS Images
+- Download here: [OS Images for PSPi 6 (othermod)](https://drive.proton.me/urls/04X9SX1KG8#zOBARZruUlqs)
 
-The following table outlines the images I have available for the various operating systems and Raspberry Pi models:
+The following table outlines the images made by othermod for the various operating systems and Raspberry Pi models:
 
 | Operating System | Zero (32-bit) | Zero 2W (32-bit) | Zero 2W (64-bit) | CM4 (32-bit) | CM4 (64-bit) |
 |------------------|:-------------:|:----------------:|:----------------:|:------------:|:------------:|
@@ -14,6 +15,15 @@ The following table outlines the images I have available for the various operati
 | Batocera         |               |                  |                  |              |       ☑️       |
 | Kali             |          ☑️     |                  |                  |       ☑️       |              |
 | Recalbox             |               |                  |                  |              |       ☑️       |
+
+### Community's OS Images
+- Download here: [OS Images for PSPi 6 (community)](https://drive.proton.me/urls/NR6F5V0FTM#2s4W1FJuyef3)
+
+The following table outlines the images made by members of the community:
+
+| Operating System | Zero (32-bit) | Zero 2W (32-bit) | Zero 2W (64-bit) | CM4 (32-bit) | CM4 (64-bit) |
+|------------------|:-------------:|:----------------:|:----------------:|:------------:|:------------:|
+| placeholder         |             |                  |                  |            |              |
 
 ***
 
