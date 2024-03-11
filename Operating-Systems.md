@@ -7,23 +7,27 @@ To get started quickly, you can download a pre-configured OS image.
 The following table outlines the images made by othermod for the various operating systems and Raspberry Pi models:
 
 | Operating System | Zero (32-bit) | Zero 2W (32-bit) | Zero 2W (64-bit) | CM4 (32-bit) | CM4 (64-bit) |
-|------------------|:-------------:|:----------------:|:----------------:|:------------:|:------------:|
-| RetroPie         |      ☑️       |        ☑️          |                  |        ☑️    |              |
-| Lakka            |        ☑️       |        ☑️          |                  |      ☑️        |       ☑️       |
-| Ubuntu           |               |                  |                  |              |       ☑️       |
-| Raspberry Pi OS  |         ☑️      |       ☑️           |        ☑️          |     ☑️         |       ☑️       |
-| Batocera         |               |                  |                  |              |       ☑️       |
-| Kali             |          ☑️     |                  |                  |       ☑️       |              |
-| Recalbox             |               |                  |                  |              |       ☑️       |
+| ---------------- | :-----------: | :--------------: | :--------------: | :----------: | :----------: |
+| RetroPie         |       ☑️       |        ☑️         |                  |      ☑️       |              |
+| Lakka            |       ☑️       |        ☑️         |                  |      ☑️       |      ☑️       |
+| Ubuntu           |               |                  |                  |              |      ☑️       |
+| Raspberry Pi OS  |       ☑️       |        ☑️         |        ☑️         |      ☑️       |      ☑️       |
+| Batocera         |               |                  |                  |              |      ☑️       |
+| Kali             |       ☑️       |                  |                  |      ☑️       |              |
+| Recalbox         |               |                  |                  |              |      ☑️       |
 
 ### Community's OS Images
 - Download here: [OS Images for PSPi 6 (community)](https://drive.proton.me/urls/NR6F5V0FTM#2s4W1FJuyef3)
 
 The following table outlines the images made by members of the community:
 
-| Operating System | Created By| Zero (32-bit) | Zero 2W (32-bit) | Zero 2W (64-bit) | CM4 (32-bit) | CM4 (64-bit) |
-|------------------|:-------------:|:----------------:|:----------------:|:------------:|:------------:|:------------:|
-| placeholder         |             |                  |                  |            |              |              |
+| Operating System |        Created By        |                           Zero (32-bit)                           |                         Zero 2W (32-bit)                          |                         Zero 2W (64-bit)                          |                           CM4 (32-bit)                            |                                              CM4 (64-bit)                                              |
+| ---------------- | :----------------------: | :---------------------------------------------------------------: | :---------------------------------------------------------------: | :---------------------------------------------------------------: | :---------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------: |
+| RetroPie         | Cozza (Othermod Discord) |                                                                   |                                                                   |                                                                   | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |                   [Download](https://github.com/CoryManson/PSPi-Version-6/releases)                    |
+| Raspberry Pi OS  | Cozza (Othermod Discord) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |                                                                   |                   [Download](https://github.com/CoryManson/PSPi-Version-6/releases)                    |
+| Batocera 38      | Cozza (Othermod Discord) |                                                                   |                                                                   |                                                                   |                                                                   |                   [Download](https://github.com/CoryManson/PSPi-Version-6/releases)                    |
+| Batocera 39      | Cozza (Othermod Discord) |                                                                   |                                                                   |                                                                   |                                                                   |                   [Download](https://github.com/CoryManson/PSPi-Version-6/releases)                    |
+| Kali 2023.4      | Cozza (Othermod Discord) |                                                                   |                                                                   |                                                                   |                                                                   | [Download](https://stpspiproduseast001.blob.core.windows.net/pspi6/PSPi6.Kali2023-4.CM4.v0.2.0.img.xz) |
 
 ***
 
