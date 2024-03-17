@@ -17,7 +17,6 @@ The following table outlines the images made by othermod for the various operati
 | Recalbox         |               |                  |                  |              |      ☑️       |
 
 ### Community's OS Images
-- Download here: [OS Images for PSPi 6 (community)](https://drive.proton.me/urls/NR6F5V0FTM#2s4W1FJuyef3)
 
 The following table outlines the images made by members of the community:
 
