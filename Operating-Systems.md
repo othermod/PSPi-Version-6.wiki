@@ -48,12 +48,13 @@ Full instructions are available in the [GitHub repository](https://github.com/ot
 6. Safely eject the SD card after completion.
 
 ### For eMMC and Lite Boards
-1. Install and run rpiboot from the [PSPi 6 GitHub](https://raw.githubusercontent.com/othermod/PSPi-Version-6/main/rpi/eeprom/rpiboot_setup.exe). This will make the eMMC appear as a mass storage device. Rpiboot will start in a command window and wait for the CM4 to be detected.
-2. Power the PSPi off, then set the CM4 Carrier switch to USB boot.
-3. Connect the CM4 board to your computer using a miniUSB cable, and power on the PSPi back on. Rpiboot will see the CM4.
-4. Open Raspberry Pi Imager (use the install process from Step 2 of the CM4 Lite process above), which will recognize the CM4's eMMC as an SD card.
-5. Choose and write the OS image.
-6. Power off the PSPi, then reset the CM4 Carrier switch to SD/eMMC boot.
+1. Install rpiboot from the [PSPi 6 GitHub](https://raw.githubusercontent.com/othermod/PSPi-Version-6/main/rpi/eeprom/rpiboot_setup.exe). This makes the eMMC appear as a mass storage device. 
+2. Open Rpiboot (search for rpiboot in the Windows start menu). Rpiboot will start in a command window and wait for the CM4 to be detected.
+3. Power the PSPi off, then set the CM4 Carrier switch to USB boot.
+4. Connect the CM4 board to your computer using a miniUSB cable, and power on the PSPi back on. Rpiboot will see the CM4.
+5. Open Raspberry Pi Imager (use the install process from Step 2 of the CM4 Lite process above), which will recognize the CM4's eMMC as an SD card.
+6. Choose and write the OS image.
+7. Power off the PSPi, then reset the CM4 Carrier switch to SD/eMMC boot.
 
 ### Note
 - Inserting the MicroSD card into your computer is the best way to flash the OS when using CM4 Lite boards. The rpiboot method does work on both eMMC and Lite boards, but it is very slow due to the USB 2.0 speed.
