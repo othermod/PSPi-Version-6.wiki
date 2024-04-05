@@ -41,11 +41,11 @@ This guide will help you determine what needs to be purchased, and get you start
 
 - Runs 16-bit era games smoothly; many PlayStation 1 games play well.
 - Better multitasking and improved performance in OS.
-- Still very efficient, and will give a long use time between 3 and 12 hours.
+- Still very efficient, and will give a long use time between 3 and 12 hours depending on screen brightness.
 - This is my personal favorite, because it balances performance and play time.
 
 #### Raspberry Pi Compute Module 4 (CM4)
 
-- Wider emulation compatibility, plays PlayStation 1 games well.
-- Supports a variety of 32-bit and 64-bit operating systems with robust performance.
+- Wider emulation compatibility, plays PlayStation 1 games well. Plays many PSP games well, but not all.
+- Supports a variety of 32-bit and 64-bit operating systems.
 - Battery life will not be as good when using the CM4, and you can expect 2-4 hours, maybe up to 6.
