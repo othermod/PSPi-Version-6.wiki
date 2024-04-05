@@ -32,8 +32,7 @@
     - **Power Off:** When on, another momentary press will shut the OS down and power the PSPi off.
     - **Forced Power Off:** Holding it upward for 3-5 seconds will force the PSPi to power off.
     - **Sleep:** Placing it into the Hold position will activate a locked sleep mode, disabling audio, input, and the LCD. More details below.
-  - **Left Switch:** Used to cycle between high power and power efficiency modes (programmable).
-    - **Power Save Mode:** Engaged by putting the left switch in the down position. More details in the Efficiency section.
+  - **Left Switch:** This enables and disables the battert indicator (programmable).
   - **Display Button:**
       - Pressing the Display button will cycle the backlight through 8 brightness levels.
       - Holding the Display button for 2 seconds will set the current brightness level as the default brightness at bootup.
