@@ -25,9 +25,8 @@ The following table outlines the images made by members of the community:
 | RetroPie 4.8        | [Cozza](https://discord.com/users/99687768589881344) |                                                                   |                                                                   | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |
 | Raspberry Pi OS 4.3 | [Cozza](https://discord.com/users/99687768589881344) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |
 | Batocera 39         | [Cozza](https://discord.com/users/99687768589881344) |                                                                   | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |
-| Kali 2023.4         | [Cozza](https://discord.com/users/99687768589881344) |                                                                   |                                                                   | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |
-| Lakka 5.0           | [Cozza](https://discord.com/users/99687768589881344) |                                                                   |                                                                   | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |
-| Recalbox 9.1        | [Cozza](https://discord.com/users/99687768589881344) |                                                                   |                                                                   | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |
+| Lakka 5.0           | [Cozza](https://discord.com/users/99687768589881344) |                                                                   | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |
+| Recalbox 9.1        | [Cozza](https://discord.com/users/99687768589881344) |                                                                   | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) | [Download](https://github.com/CoryManson/PSPi-Version-6/releases) |
 
 ***
 
