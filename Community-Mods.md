@@ -14,7 +14,7 @@ This page showcases mods created by the community. They are not official to this
 
 ## Custom Cooling Modules:
 These are handcrafted coolers for the Raspberry Pi mounted in the PSPi.
-The links gives basic DIY instructions and cad file to make the coolers (powertool like Dremel are needed). 
+The links gives basic DIY instructions and cad files to make the coolers (powertool like Dremel are needed). 
  
 | Project                                   | link            |  Created by|
 | :---------------------------------------- |:----------------|:----------------|
