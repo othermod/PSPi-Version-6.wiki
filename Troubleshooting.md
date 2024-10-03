@@ -1,12 +1,50 @@
-### CM4 Not Powering Off After Shutdown
-If the PSPi does not power off after shutdown when using a CM4, that's because the CM4 recently got a firmware update that changes how it functions at shutdown. To change this setting, follow the instructions on the [EEPROM page](https://github.com/othermod/PSPi-Version-6/tree/main/rpi/eeprom)
+## 🔧 Common Issues and Solutions
 
-***
+### 🔌 CM4 Not Powering Off After Shutdown
 
-### No Image on PSPi
-If using the CM4 Carrier, verify that the switch is in the correct position. It should be in the SD/eMMC position when booting from the SD card or internal eMMC. It should only be in the USB Boot position when flashing firmware or an OS to the CM4.
+**Issue:** The PSPi doesn't power off after shutdown when using a CM4.
 
-Verify that the OS was correctly flashed to the SD card. I have tested each image using Raspberry Pi Imager. Also verify that the SD card is in good working condition.
+**Cause:** Recent CM4 firmware update changed shutdown behavior.
 
-### PSPi Not Fully Booting
-Make sure you didn't set a custom username and password (in Raspberry Pi Imager) for RetroPie or Lakka, because that can break the image.
+**Solution:** 
+1. Visit the [EEPROM page](https://github.com/othermod/PSPi-Version-6/tree/main/rpi/eeprom)
+2. Follow the instructions to change the shutdown setting.
+
+---
+
+### 🖥️ No Image on PSPi
+
+**Possible Causes and Solutions:**
+
+1. **CM4 Carrier Switch Position:**
+   - Verify the switch is in the correct position:
+     - SD/eMMC position: When booting from SD card or internal eMMC
+     - USB Boot position: Only when flashing firmware or OS to CM4
+
+2. **OS Flashing Issues:**
+   - Verify the OS was correctly flashed to the SD card
+   - Use Raspberry Pi Imager for flashing
+   - Check that the SD card is in good working condition
+
+---
+
+### 🚫 PSPi Not Fully Booting
+
+**Issue:** System doesn't complete the boot process.
+
+**Common Cause:** Custom username and password settings in Raspberry Pi Imager.
+
+**Solution:** 
+- Avoid setting custom username and password for RetroPie or Lakka images
+- These custom settings can break the image
+
+**Note:** If you've already set custom credentials, reflash the image without custom settings.
+
+---
+
+## 📞 Need More Help?
+
+If you're still experiencing issues after trying these solutions, consider:
+1. Double-checking all hardware connections
+2. Trying a different SD card or OS image
+3. Seeking help in the othermod Discord channel
