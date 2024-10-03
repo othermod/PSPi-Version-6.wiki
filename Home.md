@@ -13,5 +13,5 @@ Welcome to the PSPi 6 GitHub wiki! Here you'll find everything you need to know 
 
 ## 🔗 Quick Links
 
-- [🛍️ PSPi Product Page](https://othermod.com/product/pspi-6-board/) - Get your PSPi 6 board
-- [💬 Discord Community](https://discord.gg/wVeRfMQnhk) - Join the discussion and get support
+- [PSPi Product Page](https://othermod.com/product/pspi-6-board/) - Get your PSPi 6 board
+- [Discord Community](https://discord.gg/wVeRfMQnhk) - Join the discussion and get support
