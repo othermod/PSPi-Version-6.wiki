@@ -12,8 +12,10 @@ This page showcases mods created by the community. They are not official to this
 | UMD Door - 5v fan mount                   | `Coming Soon`   | `Coming Soon`   | level42        |
 | UMD Door - speaker mounts                 | `Coming Soon`   | `Coming Soon`   | level42        |
 
-## Custom PSPi Cooling Mods:
-
+## Custom Cooling Modules:
+These are handcrafted coolers for the Raspberry Pi mounted in the PSPi.
+The links gives basic DIY instructions and cad file to make the coolers (powertool like Dremel are needed). 
+ 
 | Project                                   | link            |  Created by|
 | :---------------------------------------- |:----------------|:----------------|
 | CM4 Passive Cooler                        | [CoolerMK3](https://www.dropbox.com/scl/fo/disr8y3hpqmezjpx2k3qx/h?rlkey=ffx4gim0o5k2v5omkgjtbz2bf&dl=0)      | StancOssa       |
